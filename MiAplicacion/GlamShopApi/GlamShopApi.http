@@ -1,0 +1,6 @@
+@GlamShopApi_HostAddress = http://localhost:5134
+
+GET {{GlamShopApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
